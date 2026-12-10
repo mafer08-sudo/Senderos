@@ -1,0 +1,11 @@
+export type Dificultad = 'baja' | 'media' | 'alta';
+
+export interface Sendero {
+  readonly id: string;
+  nombre: string;
+  region: string;
+  distanciaKm: number;
+  dificultad: Dificultad;
+  descripcion: string;
+  recomendado: boolean;
+}
